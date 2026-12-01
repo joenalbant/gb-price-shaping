@@ -1,0 +1,20 @@
+# ILLUSTRATIVE ASSUMPTIONS - NOT MARKET DATA.
+# Monthly GB baseload and peak forward prices for 2027 delivery, GBP/MWh.
+# How these were chosen (update after Step 2):
+#  - baseload level set near recent prices, cross-checked against Ofgem's
+#    "Electricity prices: forward delivery contracts" chart;
+#  - winter months above summer, following the monthly pattern seen in Step 2;
+#  - peak = baseload x the average peak/base ratio for that month from Step 2.
+month,base_gbp_mwh,peak_gbp_mwh
+2027-01,95.0,108.0
+2027-02,90.0,102.0
+2027-03,82.0,92.0
+2027-04,72.0,79.0
+2027-05,65.0,70.0
+2027-06,63.0,68.0
+2027-07,66.0,71.0
+2027-08,68.0,73.0
+2027-09,74.0,81.0
+2027-10,82.0,92.0
+2027-11,92.0,105.0
+2027-12,96.0,110.0
